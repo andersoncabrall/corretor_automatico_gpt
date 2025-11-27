@@ -1,7 +1,8 @@
-```markdown
 # Corretor Automático com ChatGPT
 
-![Meme estudando](https://cdn.unasp.br/unasp-blog/2024/05/spongebob-study.gif)
+<p align="center">
+  <img src="https://cdn.unasp.br/unasp-blog/2024/05/spongebob-study.gif" width="50%">
+</p>
 
 Um corretor ortográfico e gramatical simples que utiliza a API do OpenAI para revisar textos em português.
 
@@ -39,6 +40,11 @@ Edite o arquivo `.env` e adicione sua API Key:
 OPENAI_API_KEY=sua_chave_api_aqui
 ```
 
+4. Execute o programa:
+```bash
+python main.py
+```
+
 ## Estrutura do projeto
 
 ```
@@ -71,5 +77,3 @@ python main.py
 
 - Requer créditos na conta da OpenAI
 - As correções são feitas pelo modelo GPT-3.5-turbo
-- Projeto para fins educacionais
-```
